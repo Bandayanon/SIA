@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/</item>
+        <item>@font/amatic_sc_bold</item>
+        <item>@font/baloo_2_bold</item>
+        <item>@font/caveat_brush</item>
+        <item>@font/fredoka_bold</item>
+        <item>@font/gloria_hallelujah</item>
+        <item>@font/handlee</item>
+        <item>@font/nunito_extrabold</item>
+        <item>@font/pacifico</item>
+        <item>@font/quicksand_bold</item>
+        <item>@font/varela_round</item>
+    </array>
+</resources>
